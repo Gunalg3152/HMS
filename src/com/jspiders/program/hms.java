@@ -9,7 +9,7 @@ import java.sql.Connection;
 
 public class hms  {
 	private static final String dburl="jdbc:mysql://localhost/hotel_db";
-	private static final String user="root";
+	private static final String user="root"; 
 	private static final String password="gunal3152";
 	public static void main(String[] args) throws Exception {
 		try {
